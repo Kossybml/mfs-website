@@ -45,6 +45,7 @@
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet"><!-- AOS -->
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -66,7 +67,6 @@
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html" class="active">About</a></li>
           <li><a href="/#pricing">Pricing</a></li>      
-
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -79,9 +79,8 @@
   <main class="main">
 
     <!-- Page Title -->
-    <!-- Tip: replace background image with a forex/crypto themed one when you have it -->
     <div class="page-title dark-background" style="background-image: url(assets/img/misc/forex.jpg);">
-      <div class="container position-relative">
+      <div class="container position-relative" data-aos="fade-up">
         <h1>About Our Trading Academy</h1>
         <p>We help traders understand the forex and crypto markets, follow a risk-first process, and read signals with confidence — not blind hope.</p>
         <nav class="breadcrumbs">
@@ -95,94 +94,97 @@
 
     <!-- About Section -->
     <section id="about" class="about section">
-            <!-- About Hero -->
-    <div class="container">
-      <div class="row align-items-center g-4">
-        <div class="col-lg-7">
-          <h1 class="mb-3">About MyForexSignature Trading Academy</h1>
-          <p class="lead mb-3">
-            MyForexSignature is a forex and crypto trading academy dedicated to helping everyday people 
-            learn how to trade with structure, discipline, and confidence.
-          </p>
-          <p class="mb-0">
-            Through step-by-step education, live market breakdowns, and educational trading signals, 
-            we guide traders from “guessing on the charts” to trading with a clear, repeatable plan.
-          </p>
+
+      <!-- About Hero -->
+      <div class="container">
+        <div class="row align-items-center g-4" data-aos="fade-up">
+          <div class="col-lg-7" data-aos="fade-right">
+            <h1 class="mb-3">About MyForexSignature Trading Academy</h1>
+            <p class="lead mb-3">
+              MyForexSignature is a forex and crypto trading academy dedicated to helping everyday people 
+              learn how to trade with structure, discipline, and confidence.
+            </p>
+            <p class="mb-0">
+              Through step-by-step education, live market breakdowns, and educational trading signals, 
+              we guide traders from “guessing on the charts” to trading with a clear, repeatable plan.
+            </p>
+          </div>
+          <div class="col-lg-5" data-aos="fade-left">
+            <div class="p-4 rounded-4 bg-opacity-10 border border-dark">
+              <h5 class="mb-3"><i class="bi bi-graph-up-arrow me-2"></i>What We Focus On</h5>
+              <ul class="mb-0">
+                <li>Forex &amp; crypto trading education for all levels</li>
+                <li>Risk-first strategies and trading psychology</li>
+                <li>Educational forex &amp; crypto signal services</li>
+                <li>Practical mentorship and trader support</li>
+              </ul>
+            </div>
+          </div>
         </div>
-        <div class="col-lg-5">
-          <div class="p-4 rounded-4 bg-opacity-10 border border-dark">
-            <h5 class="mb-3"><i class="bi bi-graph-up-arrow me-2"></i>What We Focus On</h5>
+      </div>
+
+      <!-- Our Story -->
+      <div class="container">
+        <div class="row g-4 align-items-center my-3">
+          <div class="col-lg-6" data-aos="fade-right">
+            <h2 class="mb-3">Our Story</h2>
+            <p>
+              MyForexSignature was created to solve a simple problem: many traders jump into forex and crypto 
+              using random strategies, unverified signals, and emotional decisions. The result is usually the same— 
+              blown accounts and frustration.
+            </p>
+            <p>
+              After years of personal experience in the markets, account challenges, and mentoring traders, 
+              our founder saw the need for a structured, honest trading education platform that focuses on 
+              process over hype.
+            </p>
+            <p class="mb-0">
+              Today, MyForexSignature serves traders across different countries with practical lessons, 
+              breakdowns of real market conditions, and a supportive community that encourages consistency.
+            </p>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="about-image-wrapper">
+              <img src="assets/img/misc/buysell.jpg" alt="MyForexSignature trading education and mentorship" class="img-fluid rounded-4 shadow">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mission / Vision / Values -->
+      <div class="container">
+        <div class="row g-4 my-5 py-3">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <h3>Our Mission</h3>
+            <p>
+              To help traders build a solid trading foundation with realistic expectations, 
+              sound risk management, and strategies they fully understand.
+            </p>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <h3>Our Vision</h3>
+            <p>
+              To be the go-to online academy for forex and crypto traders who want practical education, 
+              not gambling or shortcuts.
+            </p>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <h3>Our Values</h3>
             <ul class="mb-0">
-              <li>Forex &amp; crypto trading education for all levels</li>
-              <li>Risk-first strategies and trading psychology</li>
-              <li>Educational forex &amp; crypto signal services</li>
-              <li>Practical mentorship and trader support</li>
+              <li>Transparency over hype</li>
+              <li>Education before signals</li>
+              <li>Risk management first</li>
+              <li>Discipline and patience</li>
             </ul>
           </div>
         </div>
       </div>
-    </div>
 
-        <div class="container">
-      <div class="row g-4 align-items-center my-3">
-        <div class="col-lg-6">
-          <h2 class="mb-3">Our Story</h2>
-          <p>
-            MyForexSignature was created to solve a simple problem: many traders jump into forex and crypto 
-            using random strategies, unverified signals, and emotional decisions. The result is usually the same— 
-            blown accounts and frustration.
-          </p>
-          <p>
-            After years of personal experience in the markets, account challenges, and mentoring traders, 
-            our founder saw the need for a structured, honest trading education platform that focuses on 
-            process over hype.
-          </p>
-          <p class="mb-0">
-            Today, MyForexSignature serves traders across different countries with practical lessons, 
-            breakdowns of real market conditions, and a supportive community that encourages consistency.
-          </p>
-        </div>
-        <div class="col-lg-6">
-          <div class="about-image-wrapper">
-            <img src="assets/img/misc/buysell.jpg" alt="MyForexSignature trading education and mentorship" class="img-fluid rounded-4 shadow">
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="container">
-      <div class="row g-4 my-5 py-3">
-        <div class="col-lg-4">
-          <h3>Our Mission</h3>
-          <p>
-            To help traders build a solid trading foundation with realistic expectations, 
-            sound risk management, and strategies they fully understand.
-          </p>
-        </div>
-        <div class="col-lg-4">
-          <h3>Our Vision</h3>
-          <p>
-            To be the go-to online academy for forex and crypto traders who want practical education, 
-            not gambling or shortcuts.
-          </p>
-        </div>
-        <div class="col-lg-4">
-          <h3>Our Values</h3>
-          <ul class="mb-0">
-            <li>Transparency over hype</li>
-            <li>Education before signals</li>
-            <li>Risk management first</li>
-            <li>Discipline and patience</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-
+      <!-- Education & Stats -->
       <div class="container">
-
         <div class="row gy-5 align-items-center my-3">
 
-          <div class="col-lg-6">
+          <div class="col-lg-6" data-aos="fade-right">
             <div class="content">
               <h3>Forex & Crypto Education with Real Market Experience</h3>
               <p class="lead">
@@ -193,7 +195,7 @@
                 Instead of chasing every alert on social media, we show you how the markets actually move: structure, liquidity, session timing, and macro news. You’ll learn step-by-step, from the basics of forex and crypto to advanced strategy and psychology, with live breakdowns and guided signals along the way.
               </p>
 
-              <div class="quote-section">
+              <div class="quote-section" data-aos="fade-up" data-aos-delay="100">
                 <blockquote>
                   <p>
                     "Our goal isn’t to make you dependent on signals, but to help you understand why a trade idea makes sense — and when to stay out of the market."
@@ -202,7 +204,7 @@
                 </blockquote>
               </div>
 
-              <div class="cta-buttons">
+              <div class="cta-buttons" data-aos="fade-up" data-aos-delay="150">
                 <a href="/#plan" class="btn-primary">See Membership Plan</a>
               </div>
 
@@ -212,10 +214,10 @@
             </div>
           </div>
 
-          <div class="col-lg-6">
+          <div class="col-lg-6" data-aos="fade-left">
             <div class="stats-grid">
 
-              <div class="stat-card">
+              <div class="stat-card" data-aos="zoom-in" data-aos-delay="0">
                 <div class="stat-icon">
                   <i class="bi bi-calendar-event"></i>
                 </div>
@@ -225,7 +227,7 @@
                 </div>
               </div>
 
-              <div class="stat-card">
+              <div class="stat-card" data-aos="zoom-in" data-aos-delay="100">
                 <div class="stat-icon">
                   <i class="bi bi-people"></i>
                 </div>
@@ -235,7 +237,7 @@
                 </div>
               </div>
 
-              <div class="stat-card">
+              <div class="stat-card" data-aos="zoom-in" data-aos-delay="200">
                 <div class="stat-icon">
                   <i class="bi bi-phone"></i>
                 </div>
@@ -245,7 +247,7 @@
                 </div>
               </div>
 
-              <div class="stat-card">
+              <div class="stat-card" data-aos="zoom-in" data-aos-delay="300">
                 <div class="stat-icon">
                   <i class="bi bi-graph-up-arrow"></i>
                 </div>
@@ -260,9 +262,10 @@
 
         </div><!-- End Row -->
 
-         <div class="row mt-5">
+        <!-- Who Is This For -->
+        <div class="row mt-5">
           <div class="col-12">
-            <div class="audience-section">
+            <div class="audience-section" data-aos="fade-up">
               <h2>Who Is This For?</h2>
               <p class="text-center">
                 Whether you’re completely new or already taking trades, our structure helps you grow from guessing to having a clear plan.
@@ -270,7 +273,7 @@
 
               <div class="row gy-4 mt-4">
 
-                <div class="col-lg-2 col-md-4 col-6">
+                <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="0">
                   <div class="audience-item">
                     <div class="audience-icon">
                       <i class="bi bi-book"></i>
@@ -280,7 +283,7 @@
                   </div>
                 </div>
 
-                <div class="col-lg-2 col-md-4 col-6">
+                <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="100">
                   <div class="audience-item">
                     <div class="audience-icon">
                       <i class="bi bi-currency-exchange"></i>
@@ -290,7 +293,7 @@
                   </div>
                 </div>
 
-                <div class="col-lg-2 col-md-4 col-6">
+                <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="200">
                   <div class="audience-item">
                     <div class="audience-icon">
                       <i class="bi bi-coin"></i>
@@ -300,7 +303,7 @@
                   </div>
                 </div>
 
-                <div class="col-lg-2 col-md-4 col-6">
+                <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="300">
                   <div class="audience-item">
                     <div class="audience-icon">
                       <i class="bi bi-clock-history"></i>
@@ -310,7 +313,7 @@
                   </div>
                 </div>
 
-                <div class="col-lg-2 col-md-4 col-6">
+                <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="400">
                   <div class="audience-item">
                     <div class="audience-icon">
                       <i class="bi bi-trophy"></i>
@@ -320,7 +323,7 @@
                   </div>
                 </div>
 
-                <div class="col-lg-2 col-md-4 col-6">
+                <div class="col-lg-2 col-md-4 col-6" data-aos="zoom-in" data-aos-delay="500">
                   <div class="audience-item">
                     <div class="audience-icon">
                       <i class="bi bi-bell"></i>
@@ -341,94 +344,94 @@
 
   </main>
 
-      <footer id="footer" class="footer position-relative dark-background">
-  <div class="container footer-top">
-    <div class="row gy-4">
+  <footer id="footer" class="footer position-relative dark-background">
+    <div class="container footer-top">
+      <div class="row gy-4">
 
-      <!-- About / Brand -->
-      <div class="col-lg-4 col-md-6 footer-about">
-        <a href="index.html" class="logo d-flex align-items-center">
-          <span class="sitename">MyForexSignature</span>
-        </a>
-        <p class="mt-3">
-          MyForexSignature is a forex &amp; crypto trading education brand offering
-          online courses, VIP signals, and 1:1 mentorship for traders worldwide.
-        </p>
-        <div class="footer-contact">
+        <!-- About / Brand -->
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">MyForexSignature</span>
+          </a>
           <p class="mt-3">
-            <strong>Phone:</strong>
-            <a href="tel:+2347079169257"><span>+234 707 916 9257</span></a>
+            MyForexSignature is a forex &amp; crypto trading education brand offering
+            online courses, VIP signals, and 1:1 mentorship for traders worldwide.
           </p>
-          <p>
-            <strong>Email:</strong>
-            <a href="mailto:contact@myforexsignature.com">
-              <span>contact@myforexsignature.com</span>
-            </a>
-          </p>
+          <div class="footer-contact">
+            <p class="mt-3">
+              <strong>Phone:</strong>
+              <a href="tel:+2347079169257"><span>+234 707 916 9257</span></a>
+            </p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:contact@myforexsignature.com">
+                <span>contact@myforexsignature.com</span>
+              </a>
+            </p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href="https://t.me/MyForexSignature" target="_blank" rel="noopener noreferrer"><i class="bi bi-telegram"></i></a>
+            <a href="https://wa.me/2347079169257" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://www.instagram.com/myforexsignature?igsh=bHhianhoamlhZDZt" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@mfs_academy?_r=1&_t=ZS-91OT1f512nv" target="_blank" rel="noopener noreferrer"><i class="bi bi-tiktok"></i></a>
+          </div>
         </div>
-        <div class="social-links d-flex mt-4">
-          <a href="https://t.me/MyForexSignature" target="_blank" rel="noopener noreferrer"><i class="bi bi-telegram"></i></a>
-          <a href="https://wa.me/2347079169257" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
-          <a href="https://www.instagram.com/myforexsignature?igsh=bHhianhoamlhZDZt" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
-          <a href="https://www.tiktok.com/@mfs_academy?_r=1&_t=ZS-91OT1f512nv" target="_blank" rel="noopener noreferrer"><i class="bi bi-tiktok"></i></a>
+
+        <!-- Useful Links -->
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="/#hero">Home</a></li>
+            <li><a href="about.html">About us</a></li>
+            <li><a href="/#intro">Forex &amp; Crypto Training</a></li>
+            <li><a href="/#video-news">Market News &amp; Updates</a></li>
+            <li><a href="/#pricing">Pricing &amp; Plans</a></li>
+          </ul>
         </div>
-      </div>
 
-      <!-- Useful Links -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h4>Useful Links</h4>
-        <ul>
-          <li><a href="/#hero">Home</a></li>
-          <li><a href="about.html">About us</a></li>
-          <li><a href="/#intro">Forex &amp; Crypto Training</a></li>
-          <li><a href="/#video-news">Market News &amp; Updates</a></li>
-          <li><a href="/#pricing">Pricing &amp; Plans</a></li>
-        </ul>
-      </div>
+        <!-- Trading Services -->
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Trading Services</h4>
+          <ul>
+            <li><a href="https://wa.me/2347079169257" target="_blank" rel="noopener noreferrer">1:1 Trading Mentorship</a></li>
+            <li><a href="/#pricing">VIP Forex Signals</a></li>
+            <li><a href="/#pricing">VIP Crypto Signals</a></li>
+            <li><a href="/#pricing">Pro Trader Plan</a></li>
+          </ul>
+        </div>
 
-      <!-- Trading Services -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h4>Trading Services</h4>
-        <ul>
-          <li><a href="https://wa.me/2347079169257" target="_blank" rel="noopener noreferrer">1:1 Trading Mentorship</a></li>
-          <li><a href="/#pricing">VIP Forex Signals</a></li>
-          <li><a href="/#pricing">VIP Crypto Signals</a></li>
-          <li><a href="/#pricing">Pro Trader Plan</a></li>
-        </ul>
-      </div>
+        <!-- Legal & Risk -->
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Legal &amp; Risk</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="/#faq">Trading Risk Disclaimer</a></li>
+          </ul>
+        </div>
 
-      <!-- Legal & Risk -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h4>Legal &amp; Risk</h4>
-        <ul>
-          <li><a href="privacy.html">Privacy Policy</a></li>
-          <li><a href="terms.html">Terms of Service</a></li>
-          <li><a href="/#faq">Trading Risk Disclaimer</a></li>
-        </ul>
-      </div>
+        <!-- Important Notice -->
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Important Notice</h4>
+          <ul>
+            <li>
+              Trading forex and crypto involves significant risk of loss and is not suitable for all investors.
+              Never trade money you cannot afford to lose. Past performance does not guarantee future results.
+            </li>
+          </ul>
+        </div>
 
-      <!-- Important Notice -->
-      <div class="col-lg-2 col-md-3 footer-links">
-        <h4>Important Notice</h4>
-        <ul>
-          <li>
-            Trading forex and crypto involves significant risk of loss and is not suitable for all investors.
-            Never trade money you cannot afford to lose. Past performance does not guarantee future results.
-          </li>
-        </ul>
       </div>
-
     </div>
-  </div>
 
-  <div class="container copyright text-center mt-4">
-    <p>© <span id="year"></span> <span>Copyright</span> <strong class="px-1 sitename">MyForexSignature</strong> <span>All Rights Reserved</span></p>
-    <div class="credits">
-      Designed by
-      <a href="https://bmlgraphicsweb.com/" target="_blank" rel="noopener noreferrer">BML Graphics &amp; Web.</a>
+    <div class="container copyright text-center mt-4">
+      <p>© <span id="year"></span> <span>Copyright</span> <strong class="px-1 sitename">MyForexSignature</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        Designed by
+        <a href="https://bmlgraphicsweb.com/" target="_blank" rel="noopener noreferrer">BML Graphics &amp; Web.</a>
+      </div>
     </div>
-  </div>
-</footer>
+  </footer>
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
@@ -442,6 +445,7 @@
   <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script><!-- AOS -->
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
